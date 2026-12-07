@@ -47,6 +47,12 @@ The folder is `C:\Users\User\Documents\stockexchangeapp\sec-zips`.
 
 Replace the old files with the new ones.
 
+**Where the two SEC zips come from:** both are listed on the SEC's official page **[EDGAR Application Programming Interfaces](https://www.sec.gov/search-filings/edgar-application-programming-interfaces)**. Scroll down to **"Bulk data"**. You'll find:
+- **`companyfacts.zip`**: all the numbers from every company's reports (revenue, profit, debt…)
+- **`submissions.zip`**: each company's name, industry and list of filings
+
+Click each one to download it, then move both into the `sec-zips` folder. The SEC rebuilds them every night, so a fresh download always has the newest reports.
+
 > You can skip this step. The program will download the files by itself, but that's slower and it deletes them afterwards.
 
 ### Step 2: Let the program read them
